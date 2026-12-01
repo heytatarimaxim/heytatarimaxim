@@ -39,15 +39,7 @@
 ### <img src="./assets/icons/send.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; Connect
 
 <p align="center">
-  <a href="https://discord.com" title="Discord: 298mm">
-    <img src="./assets/connect-discord.svg" width="286" alt="Discord: 298mm" />
-  </a>
-  <a href="https://t.me/maxxiii_mm" title="Telegram: @maxxiii_mm">
-    <img src="./assets/connect-telegram.svg" width="286" alt="Telegram: @maxxiii_mm" />
-  </a>
-  <a href="https://linkedin.com/in/tatarimaxim/" title="LinkedIn: Tatari Maxim">
-    <img src="./assets/connect-linkedin.svg" width="286" alt="LinkedIn: linkedin.com/in/tatarimaxim" />
-  </a>
+  <a href="https://discord.com" title="Discord: 298mm"><img src="./assets/connect-discord.svg" width="32%" alt="Discord: 298mm" /></a>&nbsp;<a href="https://t.me/maxxiii_mm" title="Telegram: @maxxiii_mm"><img src="./assets/connect-telegram.svg" width="32%" alt="Telegram: @maxxiii_mm" /></a>&nbsp;<a href="https://linkedin.com/in/tatarimaxim/" title="LinkedIn: Tatari Maxim"><img src="./assets/connect-linkedin.svg" width="32%" alt="LinkedIn: linkedin.com/in/tatarimaxim" /></a>
 </p>
 
 <br/>
