@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="286" height="76" viewBox="0 0 286 76" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="74" viewBox="0 0 452 74" fill="none">
   <defs>
-    <linearGradient id="cbg" x1="0" y1="0" x2="286" y2="76" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cbg" x1="0" y1="0" x2="452" y2="74" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#E0F2FE"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="284.5" height="74.5" rx="13" fill="url(#cbg)" stroke="#BAE6FD" stroke-width="1.2"/>
-  <rect x="16" y="17" width="42" height="42" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1"/>
-  <g transform="translate(26, 27) scale(0.92)" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
-  <text x="72" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">Telegram</text>
-  <text x="72" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" fill="#1E293B">@maxxiii_mm</text>
-  <g transform="translate(252, 29) scale(0.75)" fill="none" stroke="#0284C7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
+  <rect x="0.75" y="0.75" width="450.5" height="72.5" rx="13" fill="url(#cbg)" stroke="#BAE6FD" stroke-width="1.2"/>
+  <rect x="16" y="16" width="42" height="42" rx="10" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(26, 26) scale(0.92)" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
+  <text x="74" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">Telegram</text>
+  <text x="74" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" fill="#1E293B">@maxxiii_mm</text>
+  <g transform="translate(414, 28) scale(0.78)" fill="none" stroke="#0284C7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
 </svg>

@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Tatari Maxim — Full-Stack Developer & Systems Engineer" width="100%" />
+  <a href="https://github.com/heytatarimaxim">
+    <img src="./assets/header.svg" alt="Tatari Maxim — Full-Stack Developer & Systems Engineer" width="100%" />
+  </a>
 </div>
 
 <br/>
@@ -8,7 +10,9 @@
 
 ### <img src="./assets/icons/user.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; About Me
 
-> I build software, developer tools, automation systems, and self-hosted infrastructure. Interested in systems programming, backend development, networking, and AI-assisted engineering.
+<div align="center">
+  <img src="./assets/about.svg" alt="I build software, developer tools, automation systems, and self-hosted infrastructure. Interested in systems programming, backend development, networking, and AI-assisted engineering." width="100%" />
+</div>
 
 <br/>
 
@@ -39,7 +43,7 @@
 ### <img src="./assets/icons/send.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; Connect
 
 <p align="center">
-  <a href="https://discord.com" title="Discord: 298mm"><img src="./assets/connect-discord.svg" width="32%" alt="Discord: 298mm" /></a>&nbsp;<a href="https://t.me/maxxiii_mm" title="Telegram: @maxxiii_mm"><img src="./assets/connect-telegram.svg" width="32%" alt="Telegram: @maxxiii_mm" /></a>&nbsp;<a href="https://linkedin.com/in/tatarimaxim/" title="LinkedIn: Tatari Maxim"><img src="./assets/connect-linkedin.svg" width="32%" alt="LinkedIn: linkedin.com/in/tatarimaxim" /></a>
+  <a href="https://discord.com/users/849966915056828457" title="Discord: 298mm"><img src="./assets/connect-discord.svg" width="49%" alt="Discord: 298mm" /></a>&nbsp;<a href="https://t.me/maxxiii_mm" title="Telegram: @maxxiii_mm"><img src="./assets/connect-telegram.svg" width="49%" alt="Telegram: @maxxiii_mm" /></a><br/><a href="https://linkedin.com/in/tatarimaxim/" title="LinkedIn: Tatari Maxim"><img src="./assets/connect-linkedin.svg" width="49%" alt="LinkedIn: linkedin.com/in/tatarimaxim" /></a>&nbsp;<a href="mailto:hey.tatarimaxim@gmail.com" title="Email: hey.tatarimaxim@gmail.com"><img src="./assets/connect-email.svg" width="49%" alt="Email: hey.tatarimaxim@gmail.com" /></a>
 </p>
 
 <br/>
