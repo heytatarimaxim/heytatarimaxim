@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 920 318" fill="none">
+  
+  <rect x="0.75" y="0.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="15" y="14" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(21, 20) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></g>
+  <text x="53" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Languages</text>
+  <rect x="15" y="54" width="80" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="55" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">TypeScript</text>
+  <rect x="101" y="54" width="80" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="141" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">JavaScript</text>
+  <rect x="187" y="54" width="54" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="214" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Python</text>
+  <rect x="247" y="54" width="42" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="268" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Java</text>
+  <rect x="295" y="54" width="38" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="314" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">C#</text>
+  <rect x="339" y="54" width="38" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="358" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">SQL</text>
+
+  <rect x="468.75" y="0.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="483" y="14" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(489, 20) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g>
+  <text x="521" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Frontend</text>
+  <rect x="483" y="54" width="48" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="507" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">React</text>
+  <rect x="537" y="54" width="61" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="567.5" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Next.js</text>
+  <rect x="604" y="54" width="42" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="625" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">HTML</text>
+  <rect x="652" y="54" width="38" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="671" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">CSS</text>
+  <rect x="696" y="54" width="93" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="742.5" y="69.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Tailwind CSS</text>
+
+  <rect x="0.75" y="110.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="15" y="124" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(21, 130) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></g>
+  <text x="53" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Backend</text>
+  <rect x="15" y="164" width="61" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="45.5" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Node.js</text>
+  <rect x="82" y="164" width="61" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="112.5" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Express</text>
+  <rect x="149" y="164" width="74" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="186" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">REST APIs</text>
+
+  <rect x="468.75" y="110.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="483" y="124" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(489, 130) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></g>
+  <text x="521" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Systems</text>
+  <rect x="483" y="164" width="48" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="507" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Linux</text>
+  <rect x="537" y="164" width="61" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="567.5" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Windows</text>
+  <rect x="604" y="164" width="48" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="628" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Win32</text>
+  <rect x="658" y="164" width="42" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="679" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Bash</text>
+  <rect x="706" y="164" width="80" height="24" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="746" y="179.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">PowerShell</text>
+
+  <rect x="0.75" y="220.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="15" y="234" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(21, 240) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></g>
+  <text x="53" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Infrastructure</text>
+  <rect x="15" y="274" width="54" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="42" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Docker</text>
+  <rect x="75" y="274" width="80" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="115" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Proxmox VE</text>
+  <rect x="161" y="274" width="54" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="188" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Ubuntu</text>
+  <rect x="221" y="274" width="54" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="248" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Debian</text>
+  <rect x="281" y="274" width="48" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="305" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Nginx</text>
+  <rect x="335" y="274" width="86" height="24" rx="7" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="378" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Pterodactyl</text>
+
+  <rect x="468.75" y="220.75" width="450.5" height="94.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="483" y="234" width="28" height="28" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+  <g transform="translate(489, 240) scale(0.67)" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></g>
+  <text x="521" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Tools</text>
+  <rect x="483" y="274" width="38" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="502" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Git</text>
+  <rect x="527" y="274" width="54" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="554" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">GitHub</text>
+  <rect x="587" y="274" width="86" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="630" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">Claude Code</text>
+  <rect x="679" y="274" width="93" height="24" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="725.5" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">OpenAI Codex</text>
+</svg>
